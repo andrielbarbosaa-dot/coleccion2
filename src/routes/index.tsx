@@ -1,6 +1,6 @@
 
 import { createFileRoute } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowRight,
   Check,
@@ -146,6 +146,10 @@ const faqs = [
     "¿Cuál es la diferencia entre el Plan Básico y el Plan Completo?",
     "El Plan Básico incluye los más de 200 mapas visuales distribuidos en 10 categorías. Por solo US$ 6 adicionales, el Plan Completo incluye toda la colección y los 4 bonos de mantenimiento, cálculos básicos, planificación y diagnóstico agrícola."
   ],
+  ["¿En qué formato recibiré los mapas?", "La colección se entrega en formato digital PDF, compatible con lectores de PDF."],
+  ["¿Puedo imprimir los mapas?", "Puedes imprimir las páginas del PDF para tu consulta personal, según las condiciones de uso del material."],
+  ["¿Qué métodos de pago puedo utilizar?", "Hotmart muestra los métodos de pago disponibles para tu país durante el proceso de compra."],
+  ["¿Dónde puedo consultar las condiciones de reembolso?", "Consulta las condiciones de compra y el plazo de reembolso aplicable a tu oferta en Hotmart antes de pagar."],
   [
     "¿Los mapas sustituyen un curso o una asesoría profesional?",
     "No. Son recursos educativos y de consulta visual diseñados para complementar tu aprendizaje. No sustituyen la formación especializada ni las recomendaciones de un profesional para proyectos agrícolas reales."
@@ -208,6 +212,13 @@ function SectionLabel({ children }: { children: string }) {
 function Agricultura() {
   const [open, setOpen] = useState<number | null>(null);
   const [preview, setPreview] = useState<{src: string; title: string} | null>(null);
+
+  useEffect(() => {
+    if (!preview) return;
+    const close = (e: KeyboardEvent) => { if (e.key === "Escape") setPreview(null); };
+    document.addEventListener("keydown", close);
+    return () => document.removeEventListener("keydown", close);
+  }, [preview]);
 
   const hero = "/images/mockup_agricultura_riego.webp";
   const complete = "/images/mockup_plano_completo_agricultura.webp";
@@ -348,8 +359,11 @@ function Agricultura() {
               [
                 "03",
                 "CONSULTA SIN PERDER TIEMPO",
-                "Ten una referencia visual a mano para repasar temas cuando estudies o planifiques tus actividades."
-              ]
+                "Encuentra rápidamente el tema que necesitas repasar sin recorrer largos capítulos de teoría."
+              ],
+              ["04", "ENTIENDE EL RECORRIDO DEL AGUA", "Visualiza cómo se conectan la captación, el bombeo, la filtración y la distribución del agua."],
+              ["05", "RECONOCE POSIBLES PROBLEMAS", "Relaciona señales de fallas de riego con los componentes que conviene revisar junto a un profesional."],
+              ["06", "ESTUDIA CON MAYOR CLARIDAD", "Utiliza diagramas para complementar tus apuntes y explicar conceptos agrícolas con referencias visuales."]
             ].map(([n, t, d]) => (
               <div className="ag-reason" key={n}>
                 <strong>{n}</strong>
@@ -415,7 +429,7 @@ function Agricultura() {
                         <img
                           onClick={() => setPreview({ src: "/images/" + ({"10":"10_diagnostico_fallas_riego.webp","01":"01_riego_por_goteo.webp","02":"02_riego_por_aspersion.webp","03":"03_estacion_de_bombeo.webp","04":"04_tipos_de_suelo.webp","05":"05_desarrollo_de_cultivos.webp","06":"06_nutrientes_esenciales.webp","07":"07_sistema_riego_automatizado.webp","08":"08_sistema_hidroponico_nft.webp","09":"09_captacion_almacenamiento_agua.webp"} as Record<string,string>)[n], title })}
                           role="button"
-                          tabIndex={0}
+                          tabIndex={i >= items.length ? -1 : 0}
                           onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
                           title={"Ampliar mapa: " + title}
                           src={
@@ -659,6 +673,20 @@ function Agricultura() {
 
           <p className="ag-plan-intro">Ambos planes incluyen los +200 mapas visuales. Elige el Básico para obtener el atlas o el Completo para añadir las 4 guías prácticas por solo US$ 6 adicionales.</p>
 
+          <div className="ag-compare">
+            <table>
+              <caption>COMPARA LOS DOS PLANES</caption>
+              <thead><tr><th scope="col">Incluye</th><th scope="col">Básico</th><th scope="col">Completo</th></tr></thead>
+              <tbody>
+                {["+200 mapas visuales", "10 categorías", "Acceso de por vida", "Pago único", "4 bonos prácticos"].map((item, i) => (
+                  <tr key={item}><th scope="row">{item}</th><td>{i === 4 ? "No" : "✓"}</td><td>✓</td></tr>
+                ))}
+                <tr><th scope="row">Precio</th><td>US$ 8,90</td><td>US$ 14,90</td></tr>
+              </tbody>
+            </table>
+            <p>Por US$ 6 más, añade los cuatro bonos a tu atlas.</p>
+          </div>
+
           {/* PLAN BÁSICO */}
 
           <article className="ag-plan">
@@ -881,6 +909,16 @@ function Agricultura() {
             </div>
           ))}
 
+        </div>
+      </section>
+
+      <section className="ag-section ag-dark ag-grid ag-final">
+        <div className="ag-shell">
+          <SectionLabel>TU PRÓXIMO PASO</SectionLabel>
+          <h2>COMPRENDE EL CAMPO CON UNA REFERENCIA VISUAL SIEMPRE A MANO</h2>
+          <p>Explora más de 200 mapas, repasa los conceptos que necesitas y construye tu biblioteca agrícola digital con un solo pago.</p>
+          <CTA>QUIERO ELEGIR MI PLAN</CTA>
+          <small className="ag-cta-note">Desde US$ 8,90 · Acceso digital · Sin mensualidades</small>
         </div>
       </section>
 
