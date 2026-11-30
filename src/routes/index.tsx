@@ -666,20 +666,6 @@ function Agricultura() {
 
           <p className="ag-plan-intro">Ambos planes incluyen los +200 mapas visuales. Elige el Básico para obtener el atlas o el Completo para añadir las 4 guías prácticas por solo US$ 6 adicionales.</p>
 
-          <div className="ag-compare">
-            <table>
-              <caption>COMPARA LOS DOS PLANES</caption>
-              <thead><tr><th scope="col">Incluye</th><th scope="col">Básico</th><th scope="col">Completo</th></tr></thead>
-              <tbody>
-                {["+200 mapas visuales", "10 categorías", "Acceso de por vida", "Pago único", "4 bonos prácticos"].map((item, i) => (
-                  <tr key={item}><th scope="row">{item}</th><td>{i === 4 ? "No" : "✓"}</td><td>✓</td></tr>
-                ))}
-                <tr><th scope="row">Precio</th><td>US$ 8,90</td><td>US$ 14,90</td></tr>
-              </tbody>
-            </table>
-            <p>Por US$ 6 más, añade los cuatro bonos a tu atlas.</p>
-          </div>
-
           {/* PLAN BÁSICO */}
 
           <article className="ag-plan">
