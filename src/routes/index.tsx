@@ -226,175 +226,14 @@ function Agricultura() {
   return (
     <main className="ag-page">
 
-      {/* PRIMERA SECCIÓN */}
-
-      <section className="ag-hero ag-grid">
-        <div className="ag-shell">
-
-          <div className="ag-topstrip">
-            ATLAS VISUAL DE AGRICULTURA Y RIEGO
-          </div>
-
-          <div className="ag-tag">
-            +200 <span>MAPAS VISUALES</span>
-          </div>
-
-          <h1>
-            <em>+200 MAPAS VISUALES</em> PARA ENTENDER
-            LA AGRICULTURA Y LOS SISTEMAS DE RIEGO SIN COMPLICARTE CON MANUALES TÉCNICOS
-          </h1>
-
-          <div className="ag-rule" />
-
-          <p className="ag-lead">
-            Identifica componentes, comprende procesos y
-            consulta conceptos esenciales del campo con más de{" "}
-            <strong>200 mapas visuales ilustrados</strong>.
-          </p>
-
-          <Picture
-            src={hero}
-            alt="+200 Mapas Visuales de Agricultura y Sistemas de Riego"
-            className="ag-hero-image"
-            eager
-          />
-
-          <div className="ag-ribbon">
-            +200 MAPAS · 10 CATEGORÍAS · ACCESO DE POR VIDA
-          </div>
-
-          <p className="ag-intro">
-            Un atlas visual de consulta, diseñado para
-            estudiantes, agricultores y técnicos que quieren
-            comprender mejor la agricultura y el riego.
-          </p>
-
-          <div className="ag-checklist">
-            {[
-              "Identifica bombas, válvulas, filtros y sistemas de riego.",
-              "Comprende la relación entre el suelo, el agua y los cultivos.",
-              "Repasa conceptos agrícolas con diagramas ilustrados.",
-              "Consulta tu biblioteca desde el celular, tableta o computadora.",
-              "Paga una sola vez, sin mensualidades."
-            ].map(t => (
-              <div key={t}>
-                <Check />
-                {t}
-              </div>
-            ))}
-          </div>
-
-
-
-        </div>
-      </section>
-
-      {/* DEMOSTRACIÓN DEL PRODUCTO */}
-
-      <section className="ag-section ag-benefits ag-inside">
-        <div className="ag-shell">
-
-          <SectionLabel>
-            MIRA LO QUE ENCONTRARÁS DENTRO
-          </SectionLabel>
-
-          <h2>
-            MIRA LOS MAPAS REALES QUE FORMAN
-            <em> TU ATLAS AGRÍCOLA</em>
-          </h2>
-
-          <p className="ag-subtitle">
-            Explora ejemplos de la colección: diagramas de riego, suelos, equipos y cultivos. Amplía los mapas de la siguiente sección para observarlos con detalle.
-          </p>
-
-          <img
-            src="/images/infografico_sistemas_irrigacao.webp"
-            alt="Vista previa de las 10 categorías de mapas visuales de agricultura y riego"
-            className="ag-inside-image"
-            loading="lazy"
-            decoding="async"
-          />
-
-
-        </div>
-      </section>
-
-      {/* BENEFICIOS DEL APRENDIZAJE VISUAL */}
-
-      <section className="ag-section ag-beige">
-        <div className="ag-shell">
-
-          <SectionLabel>
-            MENOS TEXTO, MÁS COMPRENSIÓN
-          </SectionLabel>
-
-          <h2>
-            NO TIENES QUE MEMORIZARLO TODO CUANDO
-            PUEDES <em>VISUALIZARLO</em>
-          </h2>
-
-          <p className="ag-subtitle">
-            Comprender un sistema agrícola puede ser mucho
-            más sencillo cuando tienes una referencia que
-            te permite observar sus partes y conexiones.
-          </p>
-
-          <div className="ag-reasons">
-            {[
-              [
-                "01",
-                "IDENTIFICA CADA COMPONENTE",
-                "Reconoce bombas, válvulas, filtros, sensores y otros equipos mediante diagramas organizados."
-              ],
-              [
-                "02",
-                "CONECTA LOS CONCEPTOS",
-                "Comprende cómo se relacionan el agua, el suelo, los nutrientes y los sistemas de producción agrícola."
-              ],
-              [
-                "03",
-                "CONSULTA SIN PERDER TIEMPO",
-                "Encuentra rápidamente el tema que necesitas repasar sin recorrer largos capítulos de teoría."
-              ],
-              ["04", "ENTIENDE EL RECORRIDO DEL AGUA", "Visualiza cómo se conectan la captación, el bombeo, la filtración y la distribución del agua."],
-              ["05", "RECONOCE POSIBLES PROBLEMAS", "Relaciona señales de fallas de riego con los componentes que conviene revisar junto a un profesional."],
-              ["06", "ESTUDIA CON MAYOR CLARIDAD", "Utiliza diagramas para complementar tus apuntes y explicar conceptos agrícolas con referencias visuales."]
-            ].map(([n, t, d]) => (
-              <div className="ag-reason" key={n}>
-                <strong>{n}</strong>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="ag-statement">
-            MENOS TIEMPO BUSCANDO INFORMACIÓN.
-            MÁS CLARIDAD AL CONSULTARLA.
-          </div>
-
-        </div>
-      </section>
-
-      {/* CATEGORÍAS Y MAPAS */}
-
-      <section className="ag-section ag-showcase">
-        <div className="ag-shell">
-
-          <SectionLabel>
-            TODO LO QUE ENCONTRARÁS
-          </SectionLabel>
-
-          <h2>
-            EXPLORA 10 ÁREAS ESENCIALES DE TU{" "}
-            <em>ATLAS VISUAL</em>
-          </h2>
-
-          <p className="ag-subtitle">
-            Estos son 10 ejemplos de los mapas de la colección. Toca cualquier imagen para verla en grande y explorar sus componentes con más claridad.
-          </p>
-
-          <div
+      <section className="ag-hero ag-grid"><div className="ag-shell">
+<div className="ag-topstrip">⚠️ PARA QUIENES ESTÁN CANSADOS DE ADIVINAR EN EL CAMPO</div>
+<h1>Deja de perder tiempo (y dinero) sin entender tu sistema de riego. <em>+200 mapas visuales</em> te muestran cada pieza, cada proceso y cada conexión… en segundos.</h1>
+<p className="ag-lead">Bombas, válvulas, filtros, goteo, aspersión, suelos, fertirriego, automatización. Todo en diagramas ilustrados que entiendes de un vistazo, sin perderte en manuales técnicos complicados.</p>
+<Picture src={hero} alt="Atlas visual de agricultura y riego" className="ag-hero-image" eager />
+<div className="ag-ribbon">✔ Pago único · ✔ Acceso de por vida · ✔ Sin mensualidades · ✔ 7 días de garantía</div>
+<p className="ag-intro">↓ Mira los mapas reales que encontrarás dentro</p></div></section>
+<section className="ag-section ag-showcase"><div className="ag-shell"><h2>Mira los mapas reales que forman tu atlas agrícola</h2><p className="ag-subtitle">Esto no es teoría ni relleno. Son diagramas ilustrados de riego, suelos, equipos y cultivos. Toca cualquier mapa para verlo en grande y descubrir cada componente.</p>          <div
             className="ag-marquee-group"
             aria-label="Vista previa de las diez categorías"
           >
@@ -460,215 +299,92 @@ function Agricultura() {
               </div>
             ))}
           </div>
-          <p className="ag-preview-hint">Haz clic en un mapa para verlo ampliado.</p>
-        </div>
-      </section>
+<p className="ag-preview-hint">Haz clic en un mapa para verlo ampliado.</p></div></section>
+<section className="ag-section ag-beige"><div className="ag-shell"><h2>¿Te suena familiar?</h2><div className="ag-reasons">{["Abres un manual técnico y a la tercera página ya estás perdido.","Ves una válvula, un filtro o un controlador y no sabes qué hace ni dónde va.","Un sistema falla y no sabes por dónde empezar a revisar.","Estudias agricultura, pero tus apuntes no te muestran cómo se ve el sistema de verdad.","Pagas por una explicación que podrías haber entendido en 30 segundos con un buen diagrama."].map(t=><div className="ag-reason" key={t}>{t}</div>)}</div><p><strong>La verdad incómoda:</strong> en el campo, no entender un sistema sale caro. Se pierde tiempo, se pierde agua y se toman malas decisiones.</p><p className="ag-intro">Y casi siempre el problema no eres tú. Es que te enseñaron con <strong>texto</strong>, cuando el riego se entiende <strong>viendo</strong>.</p><p>Hay una forma más simple de aprenderlo 👇</p></div></section>
+<section className="ag-section"><div className="ag-shell"><h2>Atlas Visual de Agricultura y Riego: +200 mapas para entenderlo todo sin complicarte</h2><p>No es un curso largo. No es un libro pesado. Es tu <strong>biblioteca visual de consulta</strong>: abres, buscas el tema, lo ves, lo entiendes y sigues con tu día.</p><div className="ag-statement">Menos texto. Más comprensión. No tienes que memorizarlo todo cuando puedes visualizarlo.</div><Picture src="/images/infografico_sistemas_irrigacao.webp" alt="10 categorías" className="ag-inside-image"/><h2>10 categorías completas:</h2><div className="ag-checklist">{sampleKeys.map(([n,t,d])=><div key={n}><Check/><span><strong>{t}:</strong> {d}</span></div>)}</div><p>Mira qué cambia cuando lo ves con claridad 👇</p></div></section>
+<section className="ag-section ag-beige"><div className="ag-shell"><h2>Antes → Después</h2><div className="ag-compare"><table><thead><tr><th>Antes</th><th>Después</th></tr></thead><tbody>{[["Memorizar términos técnicos","Reconocer cada componente con solo verlo"],["Perder horas buscando en manuales","Encontrar el tema en segundos"],["No entender el recorrido del agua","Ver captación → bombeo → filtración → distribución"],["Dudar ante una falla","Saber qué componentes conviene revisar con un profesional"],["Estudiar solo con apuntes","Reforzar cada concepto con referencias visuales"]].map(([x,y])=><tr key={x}><td>{x}</td><td>{y}</td></tr>)}</tbody></table></div><p><strong>Y lo mejor: lo llevas en el celular.</strong> En la parcela, en el aula, en el taller o en la camioneta.</p><p className="ag-intro">¿Es para ti? Descúbrelo 👇</p></div></section>
+<section className="ag-dark ag-grid"><div className="ag-shell"><h2>¿PARA QUIÉN ES?</h2>{[["🎓 Si estás estudiando","Complementa tus apuntes, repasa conceptos antes de cada examen y visualiza los sistemas que verás en tu formación."],["🚜 Si trabajas en el campo","Familiarízate con los equipos, componentes y procesos con los que trabajas todos los días."],["🛠️ Si eres técnico agrícola","Úsalo como material de apoyo para repasar conceptos y explicar procesos de forma visual."]].map(([t,d])=><div className="ag-darkcard" key={t}><h3>{t}</h3><p>{d}</p></div>)}<h2>¿Necesito ser ingeniero agrónomo?</h2><p><strong>¡No!</strong> No necesitas dominar los términos técnicos para empezar. Explora por tema, familiarízate con los componentes y vuelve a cada mapa cuando lo necesites.</p><p>Estos son los planes 👇</p></div></section>
+<section id="planes" className="ag-pricing ag-grid"><div className="ag-shell"><div className="ag-special">★ ELIGE TU PLAN · UNA SOLA COMPRA ★</div><h2>Toda tu biblioteca agrícola con un único pago. Sin mensualidades.</h2><p className="ag-plan-intro">Ambos planes incluyen los +200 mapas visuales. Elige el Básico para tener el atlas, o el Completo para añadir 4 guías prácticas por solo <strong>US$ 6 más</strong>.</p>
+<article className="ag-plan ag-featured">
 
-      {/* DIFERENCIACIÓN */}
-
-      <section className="ag-dark ag-grid">
-        <div className="ag-shell">
-
-          <SectionLabel>
-            TU BIBLIOTECA DE CONSULTA AGRÍCOLA
-          </SectionLabel>
-
-          <h2>
-            NO SON SOLO IMÁGENES.
-            SON REFERENCIAS PARA COMPRENDER EL CAMPO.
-          </h2>
-
-          <p>
-            Una colección que reúne conceptos, componentes
-            y procesos agrícolas en un formato visual para
-            facilitar el estudio y la consulta.
-          </p>
-
-          {[
-            [
-              "01",
-              "SI ESTÁS ESTUDIANDO",
-              "Complementa tus apuntes, repasa conceptos y visualiza los sistemas que encuentras durante tu formación."
-            ],
-            [
-              "02",
-              "SI TRABAJAS EN EL CAMPO",
-              "Familiarízate con equipos, componentes y procesos relacionados con la agricultura y los sistemas de riego."
-            ],
-            [
-              "03",
-              "SI ERES TÉCNICO AGRÍCOLA",
-              "Utiliza la colección como material educativo de apoyo para repasar conceptos y explicar procesos visualmente."
-            ]
-          ].map(([n, t, d]) => (
-            <div className="ag-darkcard" key={n}>
-              <small>{n}</small>
-              <h3>{t}</h3>
-              <p>{d}</p>
-            </div>
-          ))}
-
-          <h2 className="ag-darkending">
-            APRENDE. REPASA. CONSULTA.
-          </h2>
-
-        </div>
-      </section>
-
-      {/* OBJECIÓN PRINCIPAL */}
-
-      <section className="ag-section ag-beige">
-        <div className="ag-shell">
-          <div className="ag-question">
-
-            <SectionLabel>
-              INCLUSO SI ESTÁS EMPEZANDO
-            </SectionLabel>
-
-            <h2>
-              «¿NECESITO SER INGENIERO AGRÓNOMO
-              PARA UTILIZAR LOS MAPAS?»
-            </h2>
-
-            <h3>¡NO!</h3>
-
-            <p>
-              No necesitas dominar todos los términos
-              técnicos para comenzar. Puedes explorar los
-              mapas según tus intereses, familiarizarte con
-              los componentes y regresar a cada tema cuando
-              necesites repasarlo.
-            </p>
-
-            <div className="ag-caution">
-              Los mapas son material educativo y de
-              referencia. Para instalaciones, cálculos
-              técnicos o decisiones que afecten cultivos
-              y equipos, solicita orientación profesional.
+            <div className="ag-featured-label">
+              🔥 PLAN COMPLETO · RECOMENDADO
             </div>
 
-          </div>
-        </div>
-      </section>
+            <div className="ag-planhead">
 
-      {/* BONOS */}
+              <small>
+                COLECCIÓN COMPLETA + 4 BONOS
+              </small>
 
-      <section className="ag-section ag-bonus">
-        <div className="ag-shell">
+              <h3>PLAN COMPLETO</h3>
 
-          <SectionLabel>
-            EXCLUSIVO DEL PLAN COMPLETO
-          </SectionLabel>
+              <p>
+                Por solo US$ 6 adicionales, recibe toda
+                la colección y los 4 bonos complementarios.
+              </p>
 
-          <h2>
-            LLÉVATE TAMBIÉN 4 BONOS PRÁCTICOS
-          </h2>
-
-          <p className="ag-subtitle">
-            Complementa tus mapas visuales con cuatro
-            herramientas de apoyo para organizar tareas,
-            consultar cálculos básicos, repasar conceptos
-            de mantenimiento y reconocer posibles problemas.
-          </p>
-
-          <p className="ag-bonus-value">Por solo US$ 6 más, el Plan Completo reúne los 200+ mapas y estas cuatro guías complementarias.</p>
-          {bonus.map(([n, title, desc]) => (
-            <article className="ag-bonuscard" key={n}>
-
-              <div className="ag-bonusimage">
-                <Picture
-                  src={
-                    "/images/bonus_" +
-                    n +
-                    ({
-                      "01": "_mantenimiento_riego.webp",
-                      "02": "_calculos_riego.webp",
-                      "03": "_calendario_riego.webp",
-                      "04": "_diagnostico_agricola.webp"
-                    } as Record<string, string>)[n]
-                  }
-                  alt={title}
-                />
-              </div>
-
-              <div className="ag-bonustext">
-                <h3>{title.toUpperCase()}</h3>
-                <p>{desc}</p>
-              </div>
-
-            </article>
-          ))}
-
-        </div>
-      </section>
-
-      {/* ENTREGA DIGITAL */}
-
-      <section className="ag-section ag-beige">
-        <div className="ag-shell">
-
-          <SectionLabel>
-            COMIENZA EN 3 SENCILLOS PASOS
-          </SectionLabel>
-
-          <h2>
-            TU COLECCIÓN DIGITAL, SIN ENVÍOS
-            NI MENSUALIDADES
-          </h2>
-
-          {[
-            [
-              "1",
-              "ELIGE TU COLECCIÓN",
-              "Selecciona el Plan Básico o el Plan Completo y realiza un único pago."
-            ],
-            [
-              "2",
-              "RECIBE LAS INSTRUCCIONES DE ACCESO",
-              "Una vez confirmado el pago, recibirás las instrucciones para acceder a tus materiales digitales."
-            ],
-            [
-              "3",
-              "APRENDE A TU RITMO",
-              "Explora las categorías y consulta tus mapas desde un dispositivo compatible cuando los necesites."
-            ]
-          ].map(([n, t, d]) => (
-            <div className="ag-step" key={n}>
-              <b>{n}</b>
-              <div>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </div>
             </div>
-          ))}
 
+            <div className="ag-planbody">
 
-        </div>
-      </section>
+              <div className="ag-planchecks">
+                {[
+                  "Todo lo incluido en el Plan Básico",
+                  "+200 mapas visuales ilustrados",
+                  "Las 10 categorías completas",
+                  "Riego por goteo y aspersión",
+                  "Bombas, suelos y sistemas hidráulicos",
+                  "Cultivos, fertilización y fertirriego",
+                  "Automatización e hidroponía",
+                  "Acceso digital de por vida"
+                ].map(x => (
+                  <div key={x}>
+                    <Check />
+                    {x}
+                  </div>
+                ))}
+              </div>
 
-      {/* PLANOS Y PRECIOS */}
+              <div className="ag-bonuschecks">
 
-      <section id="planes" className="ag-pricing ag-grid">
-        <div className="ag-shell">
+                <h4>🎁 INCLUYE 4 BONOS EXCLUSIVOS</h4>
 
-          <div className="ag-special">
-            ★ ELIGE TU PLAN ★
-          </div>
+                {bonus.map(([n, t]) => (
+                  <div key={n}>
+                    <Check />
+                    <span>{t}<br/><small>{bonus.find(b => b[0] === n)?.[2]}</small></span>
+                  </div>
+                ))}
 
-          <SectionLabel>
-            UNA SOLA COMPRA
-          </SectionLabel>
+              </div>
 
-          <h2>
-            TODA TU BIBLIOTECA AGRÍCOLA
-            CON UN ÚNICO PAGO
-          </h2>
+              <p className="ag-plan-intro">Por solo US$ 6 más, pasas de tener mapas a tener un sistema completo: aprender + calcular + planificar + mantener + diagnosticar.</p><Picture
+                src={complete}
+                alt="+200 mapas visuales y 4 bonos del Plan Completo"
+                className="ag-complete-mockup"
+              />
 
-          <p className="ag-plan-intro">Ambos planes incluyen los +200 mapas visuales. Elige el Básico para obtener el atlas o el Completo para añadir las 4 guías prácticas por solo US$ 6 adicionales.</p>
+              <div className="ag-price ag-goldprice">
+                <strong>US$ 14,90</strong>
+                <span>Pago único · Colección + 4 bonos</span>
+              </div>
 
-          {/* PLAN BÁSICO */}
+              <a
+                className="ag-cta"
+                href="https://pay.hotmart.com/R108635307X?off=wllkjsv7&checkoutMode=10"
+              >
+                QUIERO LOS MAPAS + 4 BONOS
+                <ArrowRight size={18} />
+              </a>
 
-          <article className="ag-plan">
+              <small className="ag-cta-note">
+                Sin mensualidades · Acceso digital · Pago por Hotmart
+              </small>
+
+            </div>
+          </article>
+<article className="ag-plan">
 
             <div className="ag-planhead">
 
@@ -720,199 +436,12 @@ function Agricultura() {
             </div>
           </article>
 
-          {/* PLAN COMPLETO */}
 
-          <article className="ag-plan ag-featured">
-
-            <div className="ag-featured-label">
-              ★ COLECCIÓN + 4 BONOS POR US$ 6 MÁS ★
-            </div>
-
-            <div className="ag-planhead">
-
-              <small>
-                COLECCIÓN COMPLETA + 4 BONOS
-              </small>
-
-              <h3>PLAN COMPLETO</h3>
-
-              <p>
-                Por solo US$ 6 adicionales, recibe toda
-                la colección y los 4 bonos complementarios.
-              </p>
-
-            </div>
-
-            <div className="ag-planbody">
-
-              <div className="ag-planchecks">
-                {[
-                  "Todo lo incluido en el Plan Básico",
-                  "+200 mapas visuales ilustrados",
-                  "Las 10 categorías completas",
-                  "Riego por goteo y aspersión",
-                  "Bombas, suelos y sistemas hidráulicos",
-                  "Cultivos, fertilización y fertirriego",
-                  "Automatización e hidroponía",
-                  "Acceso digital de por vida"
-                ].map(x => (
-                  <div key={x}>
-                    <Check />
-                    {x}
-                  </div>
-                ))}
-              </div>
-
-              <div className="ag-bonuschecks">
-
-                <h4>🎁 INCLUYE 4 BONOS EXCLUSIVOS</h4>
-
-                {bonus.map(([n, t]) => (
-                  <div key={n}>
-                    <Check />
-                    {t}
-                  </div>
-                ))}
-
-              </div>
-
-              <Picture
-                src={complete}
-                alt="+200 mapas visuales y 4 bonos del Plan Completo"
-                className="ag-complete-mockup"
-              />
-
-              <div className="ag-price ag-goldprice">
-                <strong>US$ 14,90</strong>
-                <span>Pago único · Colección + 4 bonos</span>
-              </div>
-
-              <a
-                className="ag-cta"
-                href="https://pay.hotmart.com/R108635307X?off=wllkjsv7&checkoutMode=10"
-              >
-                QUIERO LOS MAPAS + 4 BONOS
-                <ArrowRight size={18} />
-              </a>
-
-              <small className="ag-cta-note">
-                Sin mensualidades · Acceso digital · Pago por Hotmart
-              </small>
-
-            </div>
-          </article>
-
-        </div>
-      </section>
-
-      {/* SEGURIDAD Y CONFIANZA */}
-
-      <section className="ag-section ag-beige">
-        <div className="ag-shell">
-
-          <SectionLabel>
-            COMPRA CON CONFIANZA
-          </SectionLabel>
-
-          <h2>
-            PAGA UNA VEZ. CONSULTA A TU RITMO.
-          </h2>
-
-          {[
-            [
-              LockKeyhole,
-              "PAGO A TRAVÉS DE HOTMART",
-              "El proceso de pago se realiza mediante la plataforma de checkout de Hotmart."
-            ],
-            [
-              Smartphone,
-              "TU BIBLIOTECA EN FORMATO DIGITAL",
-              "Consulta los materiales desde tu celular, tableta o computadora compatible, sin esperar envíos físicos."
-            ],
-            [
-              CreditCard,
-              "SIN COBROS MENSUALES",
-              "Realiza un único pago para acceder a los materiales adquiridos conforme a las condiciones de entrega."
-            ]
-          ].map(([Icon, t, d]: any) => (
-            <div className="ag-benefit" key={t}>
-
-              <div className="ag-icon">
-                <Icon />
-              </div>
-
-              <div>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </div>
-
-            </div>
-          ))}
-
-        </div>
-      </section>
-
-      <section className="ag-section ag-beige">
-        <div className="ag-shell">
-          <div className="ag-question">
-            <SectionLabel>COMPRA CON TRANQUILIDAD</SectionLabel>
-            <LockKeyhole size={48} aria-hidden="true" />
-            <h2>7 DÍAS DE GARANTÍA</h2>
-            <p>Explora tu colección con tranquilidad. Si el material no cumple tus expectativas, puedes solicitar el reembolso a través de Hotmart dentro de los 7 días posteriores a tu compra.</p>
-            <CTA>QUIERO ACCEDER SIN RIESGO</CTA>
-          </div>
-        </div>
-      </section>
-
-      {/* PREGUNTAS FRECUENTES */}
-
-      <section className="ag-section ag-faq">
-        <div className="ag-shell">
-
-          <SectionLabel>
-            RESUELVE TUS DUDAS
-          </SectionLabel>
-
-          <h2>PREGUNTAS FRECUENTES</h2>
-
-          <p className="ag-subtitle">
-            Todo lo que necesitas saber antes de acceder
-            a tu colección digital.
-          </p>
-
-          {faqs.map(([q, a], i) => (
-            <div className="ag-faqitem" key={q}>
-
-              <button
-                aria-expanded={open === i}
-                onClick={() => setOpen(open === i ? null : i)}
-              >
-                {String(q).toUpperCase()}
-
-                <ChevronDown
-                  className={open === i ? "ag-rotated" : ""}
-                />
-
-              </button>
-
-              {open === i && <p>{a}</p>}
-
-            </div>
-          ))}
-
-        </div>
-      </section>
-
-      <section className="ag-section ag-dark ag-grid ag-final">
-        <div className="ag-shell">
-          <SectionLabel>TU PRÓXIMO PASO</SectionLabel>
-          <h2>COMPRENDE EL CAMPO CON UNA REFERENCIA VISUAL SIEMPRE A MANO</h2>
-          <p>Explora más de 200 mapas, repasa los conceptos que necesitas y construye tu biblioteca agrícola digital con un solo pago.</p>
-          <CTA>QUIERO ELEGIR MI PLAN</CTA>
-          <small className="ag-cta-note">Desde US$ 8,90 · Acceso digital · Sin mensualidades</small>
-        </div>
-      </section>
-
+<div className="ag-compare"><table><caption>Compara los dos planes</caption><thead><tr><th>Incluye</th><th>Básico</th><th>Completo</th></tr></thead><tbody>{["+200 mapas visuales","10 categorías","Acceso de por vida","Pago único","4 bonos prácticos"].map((t,i)=><tr key={t}><th>{t}</th><td>{i===4?"✗":"✓"}</td><td>✓</td></tr>)}<tr><th>Precio</th><td>US$ 8,90</td><td>US$ 14,90</td></tr></tbody></table><p>Por US$ 6 más, añade los cuatro bonos a tu atlas.</p></div>
+<h2>¿Cuánto vale entender tu sistema?</h2><p>¿Cuánto cuesta una hora de asesoría técnica? ¿Un error de mantenimiento? ¿Un manual impreso?</p><p className="ag-plan-intro">Aquí tienes más de 200 referencias visuales para consultar siempre que quieras, <strong>desde US$ 8,90, una sola vez. Para siempre.</strong> Sin mensualidades. Sin renovaciones. Sin sorpresas.</p></div></section>
+<section className="ag-section ag-beige"><div className="ag-shell"><h2>COMPRA CON CONFIANZA</h2>{[[LockKeyhole,"Pago a través de Hotmart","El proceso se realiza en su plataforma de checkout."],[Smartphone,"Tu biblioteca en formato digital","Consulta los materiales desde tu celular, tableta o computadora, sin esperar envíos."],[CreditCard,"Sin cobros mensuales","Un único pago para acceder a lo que adquieres."]].map(([Icon,t,d]:any)=><div className="ag-benefit" key={t}><div className="ag-icon"><Icon/></div><div><h3>{t}</h3><p>{d}</p></div></div>)}<div className="ag-question"><h2>🛡️ 7 DÍAS DE GARANTÍA. TODO EL RIESGO ES NUESTRO.</h2><p>Entra, explora los mapas, revisa las categorías y consulta los bonos de tu plan. Si en 7 días sientes que no es para ti, solicitas el reembolso a través de Hotmart y listo.</p><p className="ag-intro"><strong>Tú no arriesgas nada. Arriesgas más si sigues sin entender tu sistema.</strong></p><CTA>QUIERO ACCEDER SIN RIESGO</CTA></div></div></section>
+<section className="ag-section ag-faq"><div className="ag-shell"><h2>PREGUNTAS FRECUENTES</h2>{faqs.map(([q,a],i)=><div className="ag-faqitem" key={q}><button aria-expanded={open===i} onClick={()=>setOpen(open===i?null:i)}>{q}<ChevronDown className={open===i?"ag-rotated":""}/></button>{open===i&&<p>{a}</p>}</div>)}</div></section>
+<section className="ag-section ag-dark ag-grid ag-final"><div className="ag-shell"><h2>Cada día sin entender tu sistema es un día de dudas, improvisación y tiempo perdido.</h2><p>Explora más de 200 mapas, repasa lo que necesitas y construye tu biblioteca agrícola digital con <strong>un solo pago</strong>.</p><CTA to="https://pay.hotmart.com/R108635307X?off=wllkjsv7&checkoutMode=10">QUIERO LOS MAPAS + 4 BONOS: US$ 14,90</CTA><CTA to="https://pay.hotmart.com/R108635307X?off=x90jmfjk&checkoutMode=10">Solo los mapas: US$ 8,90</CTA><small className="ag-cta-note">Pago único · Acceso de por vida · 7 días de garantía · Pago seguro por Hotmart</small><p><strong>P.D.:</strong> El Plan Completo cuesta solo US$ 6 más y añade 4 herramientas prácticas. Si vas a comprar, que sea con todo lo que necesitas desde el primer día.</p><p><strong>P.P.D.:</strong> Tienes 7 días para probarlo. Si no te sirve, solicitas el reembolso. La única forma de perder aquí es no entrar.</p></div></section>
       <footer className="ag-footer">
 
         <p>
