@@ -230,7 +230,7 @@ function Agricultura() {
 
           <h1>
             <em>+200 MAPAS VISUALES</em> PARA ENTENDER
-            LA AGRICULTURA Y LOS SISTEMAS DE RIEGO
+            LA AGRICULTURA Y LOS SISTEMAS DE RIEGO SIN COMPLICARTE CON MANUALES TÉCNICOS
           </h1>
 
           <div className="ag-rule" />
@@ -238,8 +238,7 @@ function Agricultura() {
           <p className="ag-lead">
             Identifica componentes, comprende procesos y
             consulta conceptos esenciales del campo con más de{" "}
-            <strong>200 mapas visuales ilustrados</strong>,
-            sin complicarte con manuales técnicos extensos.
+            <strong>200 mapas visuales ilustrados</strong>.
           </p>
 
           <Picture
