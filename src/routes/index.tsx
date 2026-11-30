@@ -284,11 +284,7 @@ function Agricultura() {
             ))}
           </div>
 
-          <CTA />
 
-          <small className="ag-cta-note">
-            Desde US$ 8,90 · Pago único · Sin mensualidades
-          </small>
 
         </div>
       </section>
@@ -319,7 +315,6 @@ function Agricultura() {
             decoding="async"
           />
 
-          <CTA>QUIERO ACCEDER A LA COLECCIÓN</CTA>
 
         </div>
       </section>
@@ -466,7 +461,6 @@ function Agricultura() {
             ))}
           </div>
           <p className="ag-preview-hint">Haz clic en un mapa para verlo ampliado.</p>
-          <CTA>QUIERO LOS +200 MAPAS COMPLETOS</CTA>
         </div>
       </section>
 
@@ -648,7 +642,6 @@ function Agricultura() {
             </div>
           ))}
 
-          <CTA>QUIERO ELEGIR MI PLAN</CTA>
 
         </div>
       </section>
