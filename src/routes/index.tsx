@@ -149,7 +149,7 @@ const faqs = [
   ["¿En qué formato recibiré los mapas?", "La colección se entrega en formato digital PDF, compatible con lectores de PDF."],
   ["¿Puedo imprimir los mapas?", "Puedes imprimir las páginas del PDF para tu consulta personal, según las condiciones de uso del material."],
   ["¿Qué métodos de pago puedo utilizar?", "Hotmart muestra los métodos de pago disponibles para tu país durante el proceso de compra."],
-  ["¿Dónde puedo consultar las condiciones de reembolso?", "Consulta las condiciones de compra y el plazo de reembolso aplicable a tu oferta en Hotmart antes de pagar."],
+  ["¿Dónde puedo consultar las condiciones de reembolso?", "Tienes 7 días de garantía desde la compra. Si el material no cumple tus expectativas, puedes solicitar el reembolso a través de Hotmart dentro de ese plazo."],
   [
     "¿Los mapas sustituyen un curso o una asesoría profesional?",
     "No. Son recursos educativos y de consulta visual diseñados para complementar tu aprendizaje. No sustituyen la formación especializada ni las recomendaciones de un profesional para proyectos agrícolas reales."
@@ -870,6 +870,18 @@ function Agricultura() {
             </div>
           ))}
 
+        </div>
+      </section>
+
+      <section className="ag-section ag-beige">
+        <div className="ag-shell">
+          <div className="ag-question">
+            <SectionLabel>COMPRA CON TRANQUILIDAD</SectionLabel>
+            <LockKeyhole size={48} aria-hidden="true" />
+            <h2>7 DÍAS DE GARANTÍA</h2>
+            <p>Explora tu colección con tranquilidad. Si el material no cumple tus expectativas, puedes solicitar el reembolso a través de Hotmart dentro de los 7 días posteriores a tu compra.</p>
+            <CTA>QUIERO ACCEDER SIN RIESGO</CTA>
+          </div>
         </div>
       </section>
 
