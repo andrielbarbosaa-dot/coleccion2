@@ -207,6 +207,7 @@ function SectionLabel({ children }: { children: string }) {
 
 function Agricultura() {
   const [open, setOpen] = useState<number | null>(null);
+  const [preview, setPreview] = useState<{src: string; title: string} | null>(null);
 
   const hero = "/images/mockup_agricultura_riego.webp";
   const complete = "/images/mockup_plano_completo_agricultura.webp";
@@ -228,8 +229,8 @@ function Agricultura() {
           </div>
 
           <h1>
-            APRENDE CÓMO FUNCIONAN LA <em>AGRICULTURA</em> Y
-            LOS <em>SISTEMAS DE RIEGO</em>, MAPA A MAPA
+            <em>+200 MAPAS VISUALES</em> PARA ENTENDER
+            LA AGRICULTURA Y LOS SISTEMAS DE RIEGO
           </h1>
 
           <div className="ag-rule" />
@@ -238,7 +239,7 @@ function Agricultura() {
             Identifica componentes, comprende procesos y
             consulta conceptos esenciales del campo con más de{" "}
             <strong>200 mapas visuales ilustrados</strong>,
-            sin perderte entre explicaciones técnicas.
+            sin complicarte con manuales técnicos extensos.
           </p>
 
           <Picture
@@ -253,7 +254,7 @@ function Agricultura() {
           </div>
 
           <p className="ag-intro">
-            Tu biblioteca visual de consulta, diseñada para
+            Un atlas visual de consulta, diseñado para
             estudiantes, agricultores y técnicos que quieren
             comprender mejor la agricultura y el riego.
           </p>
@@ -276,7 +277,7 @@ function Agricultura() {
           <CTA />
 
           <small className="ag-cta-note">
-            Desde US$ 8,90 · Pago único · Acceso digital
+            Desde US$ 8,90 · Pago único · Sin mensualidades
           </small>
 
         </div>
@@ -292,15 +293,12 @@ function Agricultura() {
           </SectionLabel>
 
           <h2>
-            UNA BIBLIOTECA AGRÍCOLA CON{" "}
-            <em>+200 MAPAS ILUSTRADOS</em>
+            MIRA LOS MAPAS REALES QUE FORMAN
+            <em> TU ATLAS AGRÍCOLA</em>
           </h2>
 
           <p className="ag-subtitle">
-            Desde los componentes de un sistema de riego
-            hasta la relación entre el agua, los nutrientes
-            y los cultivos. Descubre una colección organizada
-            para aprender, repasar y consultar.
+            Explora ejemplos de la colección: diagramas de riego, suelos, equipos y cultivos. Amplía los mapas de la siguiente sección para observarlos con detalle.
           </p>
 
           <img
@@ -380,15 +378,12 @@ function Agricultura() {
           </SectionLabel>
 
           <h2>
-            10 ÁREAS ESENCIALES EN UNA SOLA{" "}
-            <em>COLECCIÓN VISUAL</em>
+            EXPLORA 10 ÁREAS ESENCIALES DE TU{" "}
+            <em>ATLAS VISUAL</em>
           </h2>
 
           <p className="ag-subtitle">
-            Más de 200 mapas organizados por temas.
-            Encuentra referencias sobre riego, hidráulica,
-            cultivos, suelos, fertilización y tecnología
-            agrícola sin tener que reunir materiales dispersos.
+            Estos son 10 ejemplos de los mapas de la colección. Toca cualquier imagen para verla en grande y explorar sus componentes con más claridad.
           </p>
 
           <div
@@ -419,6 +414,11 @@ function Agricultura() {
                       >
 
                         <img
+                          onClick={() => setPreview({ src: "/images/" + ({"10":"10_diagnostico_fallas_riego.webp","01":"01_riego_por_goteo.webp","02":"02_riego_por_aspersion.webp","03":"03_estacion_de_bombeo.webp","04":"04_tipos_de_suelo.webp","05":"05_desarrollo_de_cultivos.webp","06":"06_nutrientes_esenciales.webp","07":"07_sistema_riego_automatizado.webp","08":"08_sistema_hidroponico_nft.webp","09":"09_captacion_almacenamiento_agua.webp"} as Record<string,string>)[n], title })}
+                          role="button"
+                          tabIndex={0}
+                          onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
+                          title={"Ampliar mapa: " + title}
                           src={
                             "/images/" +
                             ({
@@ -452,7 +452,8 @@ function Agricultura() {
               </div>
             ))}
           </div>
-
+          <p className="ag-preview-hint">Haz clic en un mapa para verlo ampliado.</p>
+          <CTA>QUIERO LOS +200 MAPAS COMPLETOS</CTA>
         </div>
       </section>
 
@@ -563,6 +564,7 @@ function Agricultura() {
             de mantenimiento y reconocer posibles problemas.
           </p>
 
+          <p className="ag-bonus-value">Por solo US$ 6 más, el Plan Completo reúne los 200+ mapas y estas cuatro guías complementarias.</p>
           {bonus.map(([n, title, desc]) => (
             <article className="ag-bonuscard" key={n}>
 
@@ -656,6 +658,8 @@ function Agricultura() {
             CON UN ÚNICO PAGO
           </h2>
 
+          <p className="ag-plan-intro">Ambos planes incluyen los +200 mapas visuales. Elige el Básico para obtener el atlas o el Completo para añadir las 4 guías prácticas por solo US$ 6 adicionales.</p>
+
           {/* PLAN BÁSICO */}
 
           <article className="ag-plan">
@@ -715,7 +719,7 @@ function Agricultura() {
           <article className="ag-plan ag-featured">
 
             <div className="ag-featured-label">
-              ★ MÁS RECOMENDADO ★
+              ★ COLECCIÓN + 4 BONOS POR US$ 6 MÁS ★
             </div>
 
             <div className="ag-planhead">
@@ -894,6 +898,13 @@ function Agricultura() {
 
       </footer>
 
+      {preview && (
+        <div className="ag-lightbox" role="dialog" aria-modal="true" aria-label={"Vista ampliada: " + preview.title} onClick={() => setPreview(null)}>
+          <button type="button" className="ag-lightbox-close" onClick={() => setPreview(null)} aria-label="Cerrar imagen">×</button>
+          <img src={preview.src} alt={preview.title} onClick={e => e.stopPropagation()} />
+          <p>{preview.title}</p>
+        </div>
+      )}
     </main>
   );
 }
